@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Dark Roast — Specialty Coffee &amp; Café | Prahlad Nagar, Ahmedabad</title>
+  <meta name="description" content="The Dark Roast at Mondeal Square, Prahlad Nagar, Ahmedabad. Specialty coffees, Vietnamese Iced Coffee, Continental bites &amp; cozy modern ambiance." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="demo-banner">
+    <span>Sample Website Preview for <strong>The Dark Roast – Prahlad Nagar</strong></span>
+    <button id="openAdminBtn" class="banner-btn" type="button">Try Admin Panel Demo</button>
+  </div>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-title">The Dark Roast</span>
+        <span class="brand-sub">MONDEAL SQUARE • AHMEDABAD</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" type="button">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">Craft</a>
+        <a href="menu.html">Menu</a>
+        <a href="visit.html">Visit Us</a>
+        <a href="reserve.html" class="btn btn-primary btn-sm">Book a Table</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <p class="eyebrow">Specialty Coffee • Continental • Bakery</p>
+      <h1>Bold Roasts.<br /><em>Late Nights.</em> Pure Craft.</h1>
+      <p class="hero-lead">
+        Prahlad Nagar's favourite coffee house at Mondeal Square, SG Highway. Famous for
+        Vietnamese Iced Coffee, Dark Roast Brews, Pink Pasta &amp; warm café vibes.
+      </p>
+      <div class="hero-actions">
+        <a href="menu.html" class="btn btn-primary">Explore Menu</a>
+        <a href="reserve.html" class="btn btn-outline">Reserve a Table</a>
+      </div>
+      <div class="hero-highlights">
+        <div class="highlight-card">
+          <strong>4.3 ★</strong>
+          <span>Google Rating</span>
+        </div>
+        <div class="highlight-card">
+          <strong>8:30 AM – 11:30 PM</strong>
+          <span>Open All Days</span>
+        </div>
+        <div class="highlight-card">
+          <strong>Prahlad Nagar</strong>
+          <span>SG Highway</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <p class="section-tag">Explore</p>
+        <h2>More Than Just Coffee</h2>
+        <p class="section-desc">Everything you need for morning espresso runs, work sessions, or evening hangouts.</p>
+      </div>
+      <div class="quick-grid">
+        <a href="about.html" class="quick-card">
+          <span class="quick-num">01</span>
+          <h3>Our Coffee Craft</h3>
+          <p>Small-batch dark roasts, rich espresso extractions &amp; slow-brewed Vietnamese iced coffees.</p>
+          <span class="quick-arrow">Our Story →</span>
+        </a>
+        <a href="menu.html" class="quick-card">
+          <span class="quick-num">02</span>
+          <h3>Full Café Menu</h3>
+          <p>From Falafel Sandwiches &amp; Cheesy Fries to Pink Pasta and signature Hot Chocolate.</p>
+          <span class="quick-arrow">View Menu →</span>
+        </a>
+        <a href="reserve.html" class="quick-card">
+          <span class="quick-num">03</span>
+          <h3>Reserve Your Spot</h3>
+          <p>Skip the rush and book your table for catch-ups, meetings, or evening coffee.</p>
+          <span class="quick-arrow">Book Now →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt-section">
+    <div class="container">
+      <div class="section-head">
+        <p class="section-tag">Trending</p>
+        <h2>Most Ordered at The Dark Roast</h2>
+        <p class="section-desc">Handpicked favourites loved by Ahmedabad's coffee lovers.</p>
+      </div>
+      <div class="menu-grid" id="featuredMenuGrid"></div>
+      <div class="center-cta">
+        <a href="menu.html" class="btn btn-outline">View Complete Menu</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <span class="brand-title footer-brand">The Dark Roast</span>
+        <p class="footer-note">Mondeal Square, SG Highway, Prahlad Nagar, Ahmedabad.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">Craft</a>
+        <a href="menu.html">Menu</a>
+        <a href="reserve.html">Reserve</a>
+        <a href="visit.html">Visit Us</a>
+      </div>
+      <p class="footer-copy">Demo Website Preview • Includes Live Admin Panel Concept</p>
+    </div>
+  </footer>
+
+  <!-- Admin Panel Demo Modal -->
+  <div class="modal-backdrop" id="adminModal" aria-hidden="true">
+    <div class="modal-panel" role="dialog" aria-labelledby="adminTitle">
+      <div class="modal-header">
+        <div>
+          <h3 id="adminTitle">Admin Panel Demo</h3>
+          <p class="modal-sub">Add or remove menu items live — updates Home &amp; Menu pages instantly.</p>
+        </div>
+        <button class="modal-close" id="closeAdminBtn" aria-label="Close Admin Panel" type="button">×</button>
+      </div>
+      <form id="adminForm" class="admin-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="itemName">Item Name</label>
+            <input type="text" id="itemName" placeholder="e.g. Caramel Macchiato" required />
+          </div>
+          <div class="form-group">
+            <label for="itemPrice">Price (₹)</label>
+            <input type="number" id="itemPrice" placeholder="240" min="1" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="itemCategory">Category</label>
+            <select id="itemCategory">
+              <option value="Coffee">Coffee</option>
+              <option value="Cold Drinks">Cold Drinks</option>
+              <option value="Bites">Bites</option>
+              <option value="Mains">Mains</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="itemDesc">Short Description</label>
+            <input type="text" id="itemDesc" placeholder="Rich espresso with silky caramel milk" required />
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">+ Add Item to Menu</button>
+      </form>
+      <div class="admin-list-wrap">
+        <div class="admin-list-head">
+          <h4>Current Menu Items (<span id="adminCount">0</span>)</h4>
+          <button id="resetMenuBtn" class="text-btn" type="button">Reset Default Menu</button>
+        </div>
+        <div id="adminList" class="admin-list"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
